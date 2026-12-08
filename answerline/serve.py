@@ -34,7 +34,7 @@ def main() -> None:
     gateway = build_gateway(args.gateway)
     business = Business(name=args.business, industry="home services")
     server = make_server(("0.0.0.0", args.port), gateway, business)
-    print(f"answerline listening on :{args.port} gateway={args.gateway} business={business.name!r}")
+    print(f"answerline listening on :{args.port} gateway={args.gateway} business={business.name!r}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

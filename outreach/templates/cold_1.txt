@@ -1,0 +1,11 @@
+Subject: quick question about {business_name}'s missed calls
+
+Hi {owner_first},
+
+{observation}
+
+I built something that texts every caller you miss within seconds and keeps the conversation going, so the lead is still warm when someone calls back. I'm running it free for 14 days with a few plumbing and HVAC shops in exchange for a straight answer on whether it helped.
+
+Want me to set it up for {business_name}? It takes about ten minutes on your end.
+
+{sender_name}
