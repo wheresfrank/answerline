@@ -22,7 +22,7 @@ class EngineTest(unittest.TestCase):
         self.csv_path.write_text(HEADER + "\n".join(ROWS) + "\n")
         self.state_path = self.tmp / "state.json"
         self.outbox = self.tmp / "outbox"
-        self.template = Path(__file__).parent / "templates" / "cold_1.txt"
+        self.template = Path(__file__).resolve().parent.parent / "outreach" / "templates" / "cold_1.txt"
 
     def test_load_prospects_skips_rows_without_email(self):
         prospects = load_prospects(self.csv_path)
