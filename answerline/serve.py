@@ -29,12 +29,15 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8080")))
     parser.add_argument("--gateway", choices=["fake", "twilio"], default="fake")
     parser.add_argument("--business", default=os.environ.get("ANSWERLINE_BUSINESS", "Answerline Demo"))
+    parser.add_argument("--forward-to", default=os.environ.get("ANSWERLINE_FORWARD_TO"), help="owner phone the call rings first")
+    parser.add_argument("--public-url", default=os.environ.get("ANSWERLINE_PUBLIC_URL"), help="public HTTPS base URL Twilio can reach")
     args = parser.parse_args()
 
     gateway = build_gateway(args.gateway)
     business = Business(name=args.business, industry="home services")
-    server = make_server(("0.0.0.0", args.port), gateway, business)
-    print(f"answerline listening on :{args.port} gateway={args.gateway} business={business.name!r}", flush=True)
+    server = make_server(("0.0.0.0", args.port), gateway, business, forward_to=args.forward_to, public_base_url=args.public_url)
+    voice = "on" if (args.forward_to and args.public_url) else "off (set --forward-to and --public-url)"
+    print(f"answerline listening on :{args.port} gateway={args.gateway} business={business.name!r} voice={voice}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:
