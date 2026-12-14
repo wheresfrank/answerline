@@ -16,15 +16,17 @@ Keep it to three sentences. More than that and you sound like a bill.
 2. Ask the question that moves the lead forward. "What do you need help with?" A reply in their words is worth more than anything you guess from the caller ID.
 3. Set a real expectation. "We will get back to you within the hour." Then keep it.
 
-That is the whole thing. Acknowledge, ask, expect.
+Then add one sentence that is not optional. Tell callers who are in immediate danger what to do instead of waiting: "If you smell gas or are in immediate danger, leave the area and call 911 and your gas utility from a safe place. Do not wait for us." A caller with a suspected gas leak or a carbon monoxide alarm going off should leave and call for help, not reply to a text. Federal safety guidance says to avoid using a phone near a suspected leak and to call 911 from a safe location. Never write a text that asks such a caller to answer questions or wait for a callback.
+
+That is the whole thing. Acknowledge, ask, expect, and tell a caller in danger what to do instead of waiting.
 
 ## A worked example
 
 Say a water heater leaks on a Tuesday at 3pm when both techs are out. The text reads:
 
-"We missed your call. What do you need help with? We will get back to you within the hour."
+"We missed your call. What do you need help with? We will get back to you within the hour. If you smell gas or are in immediate danger, leave the area and call 911 and your gas utility from a safe place. Do not wait for us."
 
-Short enough to read in one glance. The caller replies "water heater leaking, need someone today." You now know it is a same-day job before you ever pick up the phone. That is a lead, not a voice mail.
+Four sentences, readable in one glance. The caller replies "water heater leaking, need someone today." You now know it is a same-day job before you ever pick up the phone. That is a lead, not a voice mail.
 
 ## What to leave out
 

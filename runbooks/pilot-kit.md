@@ -9,7 +9,7 @@ Everything needed to run a free 14-day pilot with one shop. The pilot is not sol
 > Business: ______________________  Contact: ______________________
 > Date: ____________
 >
-> What we do: when a call to your business line is not answered, the caller receives one text message that names your business and invites them to say what they need. Their reply is forwarded to you.
+> What we do: when a call to your business line is not answered, the caller receives one text message. It names your business, invites them to reply with what they need, and tells anyone who smells gas or is in immediate danger to leave the area and call 911 and their gas utility from a safe place instead of waiting. Their reply is forwarded to you.
 >
 > What we do not do: we do not answer calls, quote prices, book jobs, or send anything other than that one message. We do not market to your callers. We do not sell their numbers.
 >

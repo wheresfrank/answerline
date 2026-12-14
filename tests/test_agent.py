@@ -37,6 +37,21 @@ class MissedCallTest(unittest.TestCase):
         handle_missed_call(event, make_business(), gateway)
         self.assertIn("Jane", gateway.sent[0][1])
 
+    def test_reply_carries_emergency_guidance_by_default(self):
+        gateway = FakeGateway()
+        handle_missed_call(make_event(), make_business(), gateway)
+        self.assertIn("call 911", gateway.sent[0][1])
+
+    def test_business_can_set_or_remove_its_emergency_line(self):
+        gateway = FakeGateway()
+        custom = Business(name="Ridgeline Plumbing", industry="plumbing", emergency_line="Call 911 first for any emergency.")
+        handle_missed_call(make_event(), custom, gateway)
+        self.assertIn("Call 911 first", gateway.sent[0][1])
+        gateway = FakeGateway()
+        plain = Business(name="Ridgeline Plumbing", industry="plumbing", emergency_line="")
+        handle_missed_call(make_event(), plain, gateway)
+        self.assertNotIn("911", gateway.sent[0][1])
+
     def test_conversation_is_logged(self):
         gateway = FakeGateway()
         log = handle_missed_call(make_event(), make_business(), gateway)

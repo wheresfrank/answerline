@@ -27,7 +27,9 @@ Then create the campaign:
    text message that names the business and invites them to reply with what they need. The message is sent
    only in direct response to that customer's own inbound call. No marketing content."
 4. Sample message: "Hi, this is Ridgeline Plumbing. Sorry we missed your call. Reply here with what you need
-   and we'll get back to you as soon as possible."
+   and we'll get back to you as soon as possible. If you smell gas or are in immediate danger, leave
+   the area and call 911 and your gas utility from a safe place. Do not wait for us." (This is the exact
+   default text the handler sends. Register what will actually be sent.)
 5. Opt-in explanation: "The customer initiates contact by calling the business. The message is a direct
    response to that call. STOP is honored automatically."
 6. Submit. Campaign review takes up to 5 business days.

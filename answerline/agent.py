@@ -15,6 +15,14 @@ TEMPLATE_UNKNOWN = (
     "Reply here with what you need and we'll get back to you as soon as possible."
 )
 
+# A caller in immediate danger must not wait on a text exchange. Federal guidance (PHMSA) is to
+# leave the area, avoid using a phone near a suspected leak, and call 911 and the gas utility
+# from a safe location. Every reply carries this unless a business explicitly sets its own wording.
+DEFAULT_EMERGENCY_LINE = (
+    "If you smell gas or are in immediate danger, leave the area and call 911 and your gas "
+    "utility from a safe place. Do not wait for us."
+)
+
 
 @dataclass(frozen=True)
 class Business:
@@ -22,6 +30,7 @@ class Business:
     industry: str
     city: str | None = None
     state: str | None = None
+    emergency_line: str = DEFAULT_EMERGENCY_LINE
 
     def __post_init__(self):
         if not self.name.strip():
@@ -48,8 +57,11 @@ class ConversationLog:
 def build_reply(event: CallEvent, business: Business) -> str:
     if event.caller_name and event.caller_name.strip():
         first = event.caller_name.strip().split()[0]
-        return TEMPLATE_KNOWN.format(first=first, business=business.name)
-    return TEMPLATE_UNKNOWN.format(business=business.name)
+        text = TEMPLATE_KNOWN.format(first=first, business=business.name)
+    else:
+        text = TEMPLATE_UNKNOWN.format(business=business.name)
+    emergency = business.emergency_line.strip()
+    return f"{text} {emergency}" if emergency else text
 
 
 def handle_missed_call(

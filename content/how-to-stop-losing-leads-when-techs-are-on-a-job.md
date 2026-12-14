@@ -33,7 +33,7 @@ None of those require a human on a live call. All three fit in a text message.
 ## A text-first workflow
 
 1. A call rings through without an answer.
-2. Within seconds, the caller receives a text: "Sorry we missed your call, reply with what you need and we will get back to you."
+2. Within seconds, the caller receives a text: "Sorry we missed your call, reply with what you need and we will get back to you. If you smell gas or are in immediate danger, leave the area and call 911 and your gas utility from a safe place. Do not wait for us."
 3. The caller replies in their own words. Water heater. No heat. Address.
 4. You finish the job, read four messages instead of listening to voicemail, and call back with context.
 
