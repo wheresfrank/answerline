@@ -42,4 +42,4 @@ For two weeks, count how many missed calls reply to your text. If only a fractio
 
 ## Where Answerline fits
 
-Answerline turns this into the default for every missed call. The instant a call goes unanswered, it sends a follow-up like the one above, keeps the conversation going by text, and hands you a summary so you know which calls are urgent before you call back. Built for owner-operated plumbing, HVAC, and home-services shops that want the callback rate without the manual work.
+Answerline turns this into the default for every missed call. The instant a call goes unanswered, it sends one text that names your business, invites the caller to say what is wrong, and tells anyone who smells gas or is in immediate danger to leave and call 911 instead of waiting. If the caller replies, the reply goes to you, and you decide who to call back first. Built for owner-operated plumbing, HVAC, and home-services shops that want the callback rate without the manual work.

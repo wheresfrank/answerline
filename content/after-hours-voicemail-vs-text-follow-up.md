@@ -26,7 +26,7 @@ A homeowner calls at 9pm about a water heater that stopped working. You are on a
 
 With voicemail only, you finish, check the phone at 10:30pm, call back, and reach a machine. The lead goes to "call again tomorrow."
 
-With text follow-up, they get a reply the moment they hang up: they tell you the heater is off but not leaking, and they can wait until morning. You wake up with a qualified, bookable lead instead of a maybe.
+With text follow-up, they get a reply the moment they hang up: they tell you the heater is off but not leaking, and they can wait until morning. You wake up with the problem in the caller's own words instead of a maybe.
 
 ## Which one you should run
 
@@ -34,4 +34,4 @@ Run both if you can, but if you only set up one, set up the text. It reaches the
 
 ## Where Answerline fits
 
-Answerline turns the missed call into the text reply for you. When a call comes in and nobody can pick up, it sends a text immediately, asks what the problem is, and keeps the conversation going in writing so you call back already knowing whether it is a leak, a lockout, or something that can wait. Built for owner-operated plumbing, HVAC, and home-services shops that want the after-hours leads without the phone tag.
+Answerline turns the missed call into the text reply for you. When a call comes in and nobody can pick up, it sends one text that names your business, invites the caller to say what is wrong, and tells anyone who smells gas or is in immediate danger to leave and call 911 instead of waiting. If the caller replies, the reply goes to you, so you call back already knowing whether it is a leak, a lockout, or something that can wait. Built for owner-operated plumbing, HVAC, and home-services shops that want the after-hours leads without the phone tag.

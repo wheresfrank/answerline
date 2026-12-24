@@ -50,4 +50,4 @@ If the first number goes from zero to most and the second number is anything abo
 
 ## Where Answerline fits
 
-Answerline is the text-first workflow above, set up on your existing business number. It answers missed calls in seconds, keeps the conversation going, and hands you a summary. It is built for owner-operated plumbing, HVAC, and home-services shops that cannot afford a receptionist and cannot afford to keep losing leads either.
+Answerline is the text-first workflow above, set up on your existing business number. After a missed call it sends one text that names your business, invites the caller to say what is wrong, and tells anyone who smells gas or is in immediate danger to leave and call 911 instead of waiting. If the caller replies, the reply goes to you. It does not triage, sort, rank, or qualify anyone, and it does not ask a list of questions. Built for owner-operated plumbing, HVAC, and home-services shops that cannot afford a receptionist and cannot afford to keep losing leads either.
